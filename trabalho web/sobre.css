@@ -1,0 +1,49 @@
+body {
+  background-color: rgb(107, 147, 206);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  background-color: black;
+  color: white;
+  padding: 25px;
+}
+
+nav {
+  background-color: #0d3b66;
+  padding: 14px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.ativo {
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 25px auto;
+}
+
+.caixa {
+  background-color: white;
+  color: black;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;
+}
